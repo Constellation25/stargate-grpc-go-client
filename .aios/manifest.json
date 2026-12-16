@@ -1,0 +1,19 @@
+{
+  "service": "stargate-grpc-go-client",
+  "repo": "Constellation25/stargate-grpc-go-client",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": false,
+  "upstream_repo": null,
+  "original_developer": "Kre8tive Holdings",
+  "vertical_layer": "LAYER_2_DOMAIN_ENGINES",
+  "schema_role": "Backend compute, FastAPI microservice & sovereign engine.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=stargate-grpc-go-client&repo=Constellation25/stargate-grpc-go-client",
+  "system_graph_webview": "https://github.io?node=stargate-grpc-go-client&repo=Constellation25/stargate-grpc-go-client",
+  "stack": {
+    "HTML": 1,
+    "Go": 9
+  },
+  "updated_at": "2026-12-16T12:58:17Z"
+}

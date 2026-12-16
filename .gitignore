@@ -1,20 +1,13 @@
-.DS_Store
-
-# idea
-*.iml
-.idea
-.idea/*
-
-# go
-vendor
-.bin
-
-# vscode
-__debug_bin
-.vscode
-
-.vercel
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*token*
 node_modules/
-*.bak
-*.log
 __pycache__/
+.venv/
+*.sqlite
+*.db
+*.log
+*.bak
