@@ -13,3 +13,8 @@ vendor
 __debug_bin
 .vscode
 
+.vercel
+node_modules/
+*.bak
+*.log
+__pycache__/
